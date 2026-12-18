@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Otsu</title>
+<meta name="theme-color" content="#4F46E5">
+<meta property="og:title" content="Reservá tu turno con Otsu">
+<meta property="og:description" content="Pedí turno en los negocios de tu ciudad desde la app Otsu.">
+<link rel="stylesheet" href="/estilo.css">
+<style>
+  .store{display:block;text-align:center;background:#4F46E5;color:#fff;text-decoration:none;padding:16px;border-radius:14px;font-weight:600;font-size:17px;margin-top:20px}
+  .note{text-align:center;font-size:14px}
+  [hidden]{display:none}
+</style>
+<script>
+  // Business links and QRs are https://otsu-app.com/b/<slug> (Otsu has no web: Eze, Dec 16 2026).
+  // With the app installed, Android opens the app itself (App Links, /.well-known/assetlinks.json) and this
+  // page never shows. Without it, an Android phone goes to Google Play carrying the business in the install
+  // referrer, and the app opens that business on its first launch (otsu-mobile src/navigation/linkSlug.ts).
+  (function () {
+    var match = /^\/b\/([a-z0-9-]{1,80})\/?$/i.exec(location.pathname);
+    window.otsuSlug = match ? match[1].toLowerCase() : null;
+    var referrer = window.otsuSlug ? "otsu_slug=" + encodeURIComponent(window.otsuSlug) + "&utm_source=otsu_link" : "utm_source=otsu_web";
+    window.otsuPlayUrl = "https://play.google.com/store/apps/details?id=com.otsu.app&referrer=" + encodeURIComponent(referrer);
+    if (window.otsuSlug && /Android/i.test(navigator.userAgent)) location.replace(window.otsuPlayUrl);
+  })();
+</script>
+</head>
+<body>
+<main>
+<a class="logo" href="/">otsu</a>
+<div id="negocio" hidden>
+  <h1>Reservá desde la app Otsu</h1>
+  <p>Los turnos de este negocio se piden desde la app Otsu. Descargala en tu teléfono, abrí este mismo link otra vez y llegás directo a reservar.</p>
+  <a class="store" id="play" href="https://play.google.com/store/apps/details?id=com.otsu.app">Descargar en Google Play</a>
+  <p class="note muted">Pronto también para iPhone.</p>
+</div>
+<div id="otra" hidden>
+  <h1>No encontramos esta página</h1>
+  <p><a href="/">Ir al inicio</a></p>
+</div>
+</main>
+<script>
+  document.getElementById(window.otsuSlug ? "negocio" : "otra").hidden = false;
+  document.getElementById("play").href = window.otsuPlayUrl;
+</script>
+</body>
+</html>
