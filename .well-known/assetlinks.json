@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.otsu.app",
+      "sha256_cert_fingerprints": [
+        "1D:3A:01:49:77:2E:1D:EE:B8:D4:A7:C8:65:D4:91:94:89:9E:59:07:32:84:C0:A7:53:B4:76:2D:CF:97:E1:27"
+      ]
+    }
+  }
+]
