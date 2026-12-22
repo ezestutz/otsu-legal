@@ -1,49 +1,133 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Otsu · Reservá en segundos</title>
 <meta name="description" content="Otsu es una app para pedir turnos en peluquerías, barberías, lavaderos, estéticas y otros negocios, y para que esos negocios lleven su agenda.">
+<link rel="canonical" href="https://otsu-app.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://otsu-app.com/">
+<meta property="og:title" content="Otsu · Reservá en segundos">
+<meta property="og:description" content="Otsu es una app para pedir turnos en peluquerías, barberías, lavaderos, estéticas y otros negocios, y para que esos negocios lleven su agenda.">
+<meta property="og:image" content="https://otsu-app.com/img/otsu-compartir.png">
+<meta name="theme-color" content="#4F46E5">
 <link rel="icon" type="image/png" href="img/otsu-icono.png">
-<link rel="stylesheet" href="estilo.css">
+<link rel="preload" href="fuentes/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="inicio.css">
 </head>
 <body>
+<header class="portada">
+<nav aria-label="Principal">
+<a class="marca" href="#inicio"><svg role="img" aria-label="Otsu" xmlns="http://www.w3.org/2000/svg" viewBox="180 100 860 240"><g transform="translate(164.75 332.06) scale(0.41791)"><circle cx="310.00" cy="-261.00" r="245.70" fill="none" stroke="currentColor" stroke-width="30.60"/><line x1="310.00" y1="-261.00" x2="310.00" y2="-390.52" stroke="currentColor" stroke-width="16.32" stroke-linecap="round"/><line x1="310.00" y1="-261.00" x2="399.49" y2="-261.00" stroke="currentColor" stroke-width="16.32" stroke-linecap="round"/><path d="M871.5 3.3Q807.8 3.3 774.2 -32.7Q740.6 -68.7 740.6 -129V-632.2H771V-133.7Q771 -80.5 797.2 -52.3Q823.5 -24.1 873.9 -24.1Q924.8 -24.1 958.2 -55L974.4 -33.5Q956 -14.7 928 -5.7Q900 3.3 871.5 3.3ZM641.8 -491.5V-518.7H942.9V-491.5Z" fill="currentColor"/><path d="M1247.3 3.3Q1183.8 3.3 1128.2 -16.4Q1072.5 -36.1 1042.8 -66.4L1058.8 -90.6Q1087.6 -64 1137.6 -44.2Q1187.6 -24.3 1248.2 -24.3Q1336.7 -24.3 1375.3 -54.6Q1414 -84.9 1414 -133.4Q1414 -168.8 1395.1 -189.3Q1376.2 -209.7 1344.9 -220.7Q1313.6 -231.6 1275.9 -238.3Q1238.2 -245.1 1200.5 -253.2Q1162.8 -261.2 1131.5 -275.9Q1100.3 -290.6 1081.4 -316.4Q1062.5 -342.2 1062.5 -385.5Q1062.5 -422.2 1082.6 -453Q1102.7 -483.8 1144.4 -503Q1186.1 -522.1 1250.7 -522.1Q1299.3 -522.1 1347.1 -507.8Q1395 -493.5 1424.7 -469.8L1408.8 -445.6Q1377.1 -470.3 1335.5 -482.4Q1293.9 -494.4 1250.6 -494.4Q1168.6 -494.4 1131.1 -463.1Q1093.7 -431.9 1093.7 -386.1Q1093.7 -349.6 1112.5 -328.2Q1131.4 -306.8 1162.7 -295.3Q1194 -283.8 1231.7 -277Q1269.4 -270.3 1306.7 -262.2Q1343.9 -254.2 1375.2 -240Q1406.5 -225.8 1425.4 -201Q1444.2 -176.1 1444.2 -133.8Q1444.2 -93.5 1422.3 -62.4Q1400.4 -31.2 1356.7 -13.9Q1313.1 3.3 1247.3 3.3Z" fill="currentColor"/><path d="M1800.1 3.3Q1733.7 3.3 1685.7 -21.2Q1637.7 -45.8 1611.8 -94.2Q1585.9 -142.7 1585.9 -213.7V-518.7H1616.3V-215.2Q1616.3 -121.8 1664.5 -73.3Q1712.8 -24.8 1800.7 -24.8Q1863.6 -24.8 1909.2 -51.3Q1954.8 -77.8 1979.2 -126.4Q2003.6 -174.9 2003.6 -238.8V-518.7H2034V0H2004.1V-145.5L2008 -137.8Q1985.4 -72.8 1931.7 -34.7Q1878 3.3 1800.1 3.3Z" fill="currentColor"/></g></svg></a>
+<a href="#clientes">Clientes</a>
+<a href="#negocios">Negocios</a>
+<a class="opcional" href="#preguntas">Preguntas</a>
+</nav>
+<div class="portada-cuerpo" id="inicio">
+<div class="texto">
+<h1>Reservá en segundos</h1>
+<p class="bajada">Otsu es una app para pedir turnos en peluquerías, barberías, lavaderos, estéticas y otros negocios, y para que esos negocios lleven su agenda.</p>
+<ul class="tiendas">
+<li class="tienda" data-tienda="android"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.6v16.8c0 .9 1 1.4 1.7.9l13-8.4a1.1 1.1 0 0 0 0-1.8l-13-8.4C6 2.200 5 2.700 5 3.600z"/></svg><span><small>Próximamente en</small> <b>Google Play</b></span></li>
+<li class="tienda" data-tienda="iphone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.500 18.500h3"/></svg><span><small>Próximamente en</small> <b>App Store</b></span></li>
+</ul>
+</div>
+<div class="escena">
+<span class="aro"></span>
+<div class="cel"><img src="img/capturas/agenda.webp" width="720" height="1558" alt="La agenda del día de una barbería en Otsu, con los turnos confirmados"></div>
+<div class="cel"><img src="img/capturas/horarios.webp" width="720" height="1558" alt="Los horarios libres y ocupados de un jueves en Otsu"></div>
+</div>
+</div>
+</header>
+
 <main>
-<img class="icono" src="img/otsu-icono.png" width="72" height="72" alt="Ícono de Otsu">
-<h1>Otsu</h1>
-<p class="lema">Reservá en segundos</p>
-<p>Otsu es una app para pedir turnos en peluquerías, barberías, lavaderos, estéticas y otros negocios, y para que esos negocios lleven su agenda.</p>
+<section id="clientes">
+<h2>Ves qué horarios hay y pedís el tuyo</h2>
+<p class="bajada">Sin llamar ni escribir para preguntar qué queda libre.</p>
+<ol class="pasos">
+<li><div class="vista"><div class="cel"><img src="img/capturas/horarios.webp" width="720" height="1558" alt="Grilla de horarios: los libres se pueden tocar y los ocupados están tachados" loading="lazy"></div></div>
+<h3>Elegís servicio, día y hora</h3><p>Ves el día entero, con lo que está libre y lo que ya está ocupado.</p></li>
+<li><div class="vista pie"><div class="cel"><img src="img/capturas/pedir.webp" width="720" height="1558" alt="Resumen del turno con servicio, precio, día y hora, y el botón Pedir turno" loading="lazy"></div></div>
+<h3>Revisás y pedís el turno</h3><p>Antes de mandarlo tenés el resumen a la vista. Queda pendiente hasta que el negocio responda.</p></li>
+<li><div class="vista"><div class="cel"><img src="img/capturas/confirmado.webp" width="720" height="1558" alt="Notificación de turno confirmado" loading="lazy"></div></div>
+<h3>Te avisamos cuando lo confirman</h3><p>Te llega la respuesta al celular y el turno queda guardado en Mis turnos.</p></li>
+</ol>
+<dl class="datos">
+<div><dt>Buscás por ciudad, servicio o nombre</dt><dd>Y si compartís tu ubicación, ves primero los negocios que te quedan más cerca.</dd></div>
+<div><dt>Mirás sin crear una cuenta</dt><dd>Podés ver negocios, servicios y horarios. La cuenta la necesitás recién para pedir el turno.</dd></div>
+<div><dt>Tenés todos tus turnos juntos</dt><dd>Aunque sean de negocios distintos, por día, por semana o en una lista.</dd></div>
+<div><dt>Cancelás desde la app</dt><dd>Si el negocio pide avisar con tiempo, la app te muestra hasta cuándo podés.</dd></div>
+</dl>
+</section>
 
-<div class="card">
-<h2>Si querés un turno</h2>
-<ul>
-<li>Buscás negocios de tu ciudad y ves sus servicios.</li>
-<li>Elegís día y horario, y mandás la solicitud.</li>
-<li>Te avisamos cuando el negocio confirma el turno, y ves todos tus turnos en un solo lugar.</li>
-</ul>
+<section class="negocios" id="negocios">
+<h2>Tu negocio recibe turnos mientras atendés</h2>
+<p class="bajada">Los clientes piden solos, vos decidís cuáles tomás y la agenda se arma en el celular.</p>
+<div class="paneles">
+<article class="panel p5 lleno"><div><h3>Aceptás o rechazás con un toque</h3><p>Cada pedido te llega como aviso, con quién es, qué quiere y para cuándo.</p></div>
+<div class="recorte"><div class="cel"><img src="img/capturas/solicitudes.webp" width="720" height="1558" alt="Solicitudes de turno con los botones Aceptar y Rechazar" loading="lazy"></div></div></article>
+<article class="panel p7"><div><h3>Ves el día o la semana completa</h3><p>También cargás los turnos que te piden en persona o por teléfono, y bloqueás los horarios en los que no atendés.</p></div>
+<div class="recorte"><div class="tablet"><img src="img/capturas/tablet.webp" width="1400" height="1866" loading="lazy" alt="La agenda de la semana de una barbería, vista en una tablet"></div></div></article>
+<article class="panel p7"><div><h3>Compartís tu link o tu QR</h3><p>Mandalo por WhatsApp, ponelo en tus redes o imprimilo para el mostrador. También podés compartir una imagen con los horarios que te quedan libres hoy.</p></div>
+<div class="recorte"><div class="cel"><img src="img/capturas/negocio.webp" width="720" height="1558" alt="La pantalla de un negocio, con los botones para copiar el link, compartirlo y compartir el QR" loading="lazy"></div></div></article>
+<article class="panel p5"><div><h3>Sabés cuánto entra</h3><p>Las ventas por día, semana y mes, según los turnos que atendiste y los que vienen.</p></div>
+<div class="recorte"><div class="cel"><img src="img/capturas/ventas.webp" width="720" height="1558" alt="Pantalla de ventas del mes, con datos de ejemplo" loading="lazy"></div></div></article>
 </div>
+<dl class="datos">
+<div><dt>Tu equipo, con sus accesos</dt><dd>Sumás a quienes trabajan con vos y elegís qué ve cada persona: todos los turnos o solo los suyos.</dd></div>
+<div><dt>Turnos fijos</dt><dd>Para quien viene siempre: todos los días, todas las semanas o todos los meses.</dd></div>
+<div><dt>Servicios y horarios a tu manera</dt><dd>Cargás duración, precio, feriados y cierres. Si preferís, no mostrás los precios.</dd></div>
+<div><dt>Recordatorios</dt><dd>Elegís con cuánta anticipación avisarles a tus clientes que tienen un turno.</dd></div>
+</dl>
+</section>
 
-<div class="card">
-<h2>Si tenés un negocio</h2>
-<ul>
-<li>Recibís las solicitudes y las aceptás o las rechazás.</li>
-<li>Llevás la agenda, los servicios, los horarios y tu equipo.</li>
-<li>Compartís tu link o tu QR para que te reserven.</li>
-</ul>
+<section class="precio">
+<h2>El primer mes es gratis</h2>
+<div><p>Vale para el primer negocio de tu cuenta y no hace falta cargar una tarjeta. Después son <strong>$ 25.000 por mes</strong> por cada negocio, con todo incluido y sin permanencia mínima.</p>
+<p>Para los clientes, usar Otsu no tiene costo.</p></div>
+</section>
+
+<section class="preguntas" id="preguntas">
+<h2>Preguntas frecuentes</h2>
+<div>
+<details open data-antes><summary>¿Cuándo voy a poder descargarla?</summary><p>Estamos preparando la salida en Google Play y en App Store. Cuando esté disponible, los botones de esta página te van a llevar a la tienda.</p></details>
+<details><summary>¿El turno queda confirmado cuando lo pido?</summary><p>No. Primero lo recibe el negocio, que lo acepta o lo rechaza, y te avisamos lo que respondió. Si no contesta a tiempo, la solicitud vence y podés pedir otro horario.</p></details>
+<details><summary>¿Se paga el turno por la app?</summary><p>No. El servicio se lo pagás directamente al negocio, como lo arregles con ellos.</p></details>
+<details><summary>¿Puedo cambiar el horario de un turno?</summary><p>No se reprograma: cancelás ese turno y pedís otro en el horario que te sirva.</p></details>
+<details><summary>Tengo un negocio, ¿qué pasa si dejo de pagar?</summary><p>Si un cobro falla tenés 14 días para regularizarlo. Si no, tu negocio deja de aparecer en las búsquedas y tu link no toma turnos nuevos, pero seguís usando la agenda y no perdés ningún dato.</p></details>
+<details><summary>¿Puedo tener más de un negocio?</summary><p>Sí. Los manejás todos con la misma cuenta, y cada uno tiene su propia suscripción.</p></details>
 </div>
+</section>
 
-<div class="card">
+<section class="cuenta">
+<div>
 <h2>Tu cuenta y tus datos</h2>
-<p>Podés entrar con Google o con email y contraseña. Si entrás con Google, Otsu recibe solo tu nombre, tu email y tu foto de perfil: los usamos para crear tu cuenta y para que el negocio sepa quién pide el turno. No vendemos tus datos ni los usamos para publicidad.</p>
-<p>Lo explicamos completo en la <a href="https://otsu-app.com/privacidad">Política de privacidad</a>.</p>
+<div><p>Podés entrar con Google o con email y contraseña. Si entrás con Google, Otsu recibe solo tu nombre, tu email y tu foto de perfil: los usamos para crear tu cuenta y para que el negocio sepa quién pide el turno. No vendemos tus datos ni los usamos para publicidad.</p>
+<p>Lo explicamos completo en la <a href="https://otsu-app.com/privacidad">Política de privacidad</a>.</p></div>
 </div>
+</section>
+
+<section class="cierre">
+<div>
+<h2><span data-antes>Falta poco para que la uses</span><span data-despues hidden>Bajala y pedí tu próximo turno</span></h2>
+<p class="bajada">Para Android y para iPhone.</p>
+<ul class="tiendas">
+<li class="tienda" data-tienda="android"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.6v16.8c0 .9 1 1.4 1.7.9l13-8.4a1.1 1.1 0 0 0 0-1.8l-13-8.4C6 2.200 5 2.700 5 3.600z"/></svg><span><small>Próximamente en</small> <b>Google Play</b></span></li>
+<li class="tienda" data-tienda="iphone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.500 18.500h3"/></svg><span><small>Próximamente en</small> <b>App Store</b></span></li>
+</ul>
+</div>
+<svg class="reloj" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-linecap="round" aria-hidden="true"><circle cx="100" cy="100" r="92" stroke-width="11"/><path id="aguja-minuto" d="M100 100V46" stroke-width="6"/><path id="aguja-hora" d="M100 100V64" stroke-width="6" transform="rotate(90 100 100)"/></svg>
+</section>
+</main>
 
 <footer>
-<a href="https://otsu-app.com/privacidad">Política de privacidad</a> ·
-<a href="https://otsu-app.com/terminos">Términos y condiciones</a> ·
+<a class="marca" href="#inicio"><svg role="img" aria-label="Otsu" xmlns="http://www.w3.org/2000/svg" viewBox="180 100 860 240"><g transform="translate(164.75 332.06) scale(0.41791)"><circle cx="310.00" cy="-261.00" r="245.70" fill="none" stroke="currentColor" stroke-width="30.60"/><line x1="310.00" y1="-261.00" x2="310.00" y2="-390.52" stroke="currentColor" stroke-width="16.32" stroke-linecap="round"/><line x1="310.00" y1="-261.00" x2="399.49" y2="-261.00" stroke="currentColor" stroke-width="16.32" stroke-linecap="round"/><path d="M871.5 3.3Q807.8 3.3 774.2 -32.7Q740.6 -68.7 740.6 -129V-632.2H771V-133.7Q771 -80.5 797.2 -52.3Q823.5 -24.1 873.9 -24.1Q924.8 -24.1 958.2 -55L974.4 -33.5Q956 -14.7 928 -5.7Q900 3.3 871.5 3.3ZM641.8 -491.5V-518.7H942.9V-491.5Z" fill="currentColor"/><path d="M1247.3 3.3Q1183.8 3.3 1128.2 -16.4Q1072.5 -36.1 1042.8 -66.4L1058.8 -90.6Q1087.6 -64 1137.6 -44.2Q1187.6 -24.3 1248.2 -24.3Q1336.7 -24.3 1375.3 -54.6Q1414 -84.9 1414 -133.4Q1414 -168.8 1395.1 -189.3Q1376.2 -209.7 1344.9 -220.7Q1313.6 -231.6 1275.9 -238.3Q1238.2 -245.1 1200.5 -253.2Q1162.8 -261.2 1131.5 -275.9Q1100.3 -290.6 1081.4 -316.4Q1062.5 -342.2 1062.5 -385.5Q1062.5 -422.2 1082.6 -453Q1102.7 -483.8 1144.4 -503Q1186.1 -522.1 1250.7 -522.1Q1299.3 -522.1 1347.1 -507.8Q1395 -493.5 1424.7 -469.8L1408.8 -445.6Q1377.1 -470.3 1335.5 -482.4Q1293.9 -494.4 1250.6 -494.4Q1168.6 -494.4 1131.1 -463.1Q1093.7 -431.9 1093.7 -386.1Q1093.7 -349.6 1112.5 -328.2Q1131.4 -306.8 1162.7 -295.3Q1194 -283.8 1231.7 -277Q1269.4 -270.3 1306.7 -262.2Q1343.9 -254.2 1375.2 -240Q1406.5 -225.8 1425.4 -201Q1444.2 -176.1 1444.2 -133.8Q1444.2 -93.5 1422.3 -62.4Q1400.4 -31.2 1356.7 -13.9Q1313.1 3.3 1247.3 3.3Z" fill="currentColor"/><path d="M1800.1 3.3Q1733.7 3.3 1685.7 -21.2Q1637.7 -45.8 1611.8 -94.2Q1585.9 -142.7 1585.9 -213.7V-518.7H1616.3V-215.2Q1616.3 -121.8 1664.5 -73.3Q1712.8 -24.8 1800.7 -24.8Q1863.6 -24.8 1909.2 -51.3Q1954.8 -77.8 1979.2 -126.4Q2003.6 -174.9 2003.6 -238.8V-518.7H2034V0H2004.1V-145.5L2008 -137.8Q1985.4 -72.8 1931.7 -34.7Q1878 3.3 1800.1 3.3Z" fill="currentColor"/></g></svg></a>
+<a href="https://otsu-app.com/privacidad">Política de privacidad</a>
+<a href="https://otsu-app.com/terminos">Términos y condiciones</a>
 <a href="https://otsu-app.com/privacidad#eliminar">Cómo eliminar tu cuenta y tus datos</a>
+<p>Las capturas son de la app, con negocios y datos de ejemplo.</p>
 </footer>
-</main>
+<script src="tiendas.js"></script>
 </body>
 </html>

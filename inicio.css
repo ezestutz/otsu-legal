@@ -1,0 +1,121 @@
+/* Solo la página de inicio. Las páginas legales usan estilo.css. */
+@font-face{font-family:Montserrat;src:url(fuentes/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--indigo:#4F46E5;--lila:#EEF2FF;--borde:#C7D2FE;--ambar:#F59E0B;--ambar-claro:#FEF3C7;--tinta:#1E1B3A;--gris:#5B5776;--lado:max(20px,4vw,calc((100vw - 1160px)/2))}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--tinta);font:450 17px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+img,svg{display:block;max-width:100%}
+a{color:var(--indigo)}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+h1,h2{font-weight:300;letter-spacing:-.03em;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,56px);line-height:1.08}
+h3{font-size:21px;font-weight:600;line-height:1.3;letter-spacing:-.01em}
+:focus-visible{outline:3px solid var(--ambar);outline-offset:3px;border-radius:6px}
+section,footer{padding:clamp(64px,9vw,120px) var(--lado)}
+.bajada{font-size:clamp(17px,1.6vw,20px);max-width:36em;margin-top:18px;color:var(--gris)}
+
+/* Portada */
+.portada{background:var(--indigo);color:#fff;padding:0 var(--lado);overflow:hidden}
+nav{display:flex;align-items:center;gap:8px 32px;padding:26px 0}
+nav svg{height:34px;width:auto}
+nav a{color:#fff;text-decoration:none;font-weight:550;font-size:16px;padding:10px 0}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+nav .marca{margin-right:auto;padding:0}
+.portada-cuerpo{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:40px;align-items:center}
+.portada h1{font-size:clamp(46px,6.6vw,84px);line-height:1}
+.portada .bajada{color:#fff;margin-top:26px;max-width:26em}
+.texto{padding:40px 0 72px}
+.tiendas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;padding:0;list-style:none}
+.tienda{display:flex;align-items:center;gap:14px;min-height:64px;padding:10px 24px 10px 18px;border-radius:16px;background:#fff;color:var(--indigo);text-decoration:none;line-height:1.2}
+.tienda svg{width:28px;height:28px;flex:none}
+.tienda small{display:block;font-size:13px;font-weight:550;color:var(--gris)}
+.tienda b{font-size:19px;font-weight:650}
+a.tienda:hover{background:var(--lila)}
+.escena{position:relative;height:min(660px,58vw);min-height:520px}
+.aro{position:absolute;left:50%;top:7%;width:112%;aspect-ratio:1;translate:-50% 0;border:clamp(18px,2.6vw,34px) solid #6D65EC;border-radius:50%}
+.cel{border:8px solid var(--tinta);border-radius:40px;overflow:hidden;background:#fff;box-shadow:0 24px 50px -18px rgb(30 27 58/.45)}
+.cel img{width:100%;height:auto}
+.escena .cel{position:absolute;width:52%;max-width:290px}
+.escena .cel:nth-of-type(1){left:3%;top:120px}
+.escena .cel:nth-of-type(2){right:1%;top:34px}
+
+/* Pasos del cliente */
+.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:52px 0 0;padding:0;list-style:none}
+.pasos p{color:var(--gris);margin-top:8px}
+.vista{height:440px;background:var(--lila);border-radius:28px;overflow:hidden;display:flex;justify-content:center;margin-bottom:24px}
+.vista .cel{width:min(270px,78%);height:max-content;margin-top:40px;box-shadow:none;border-color:var(--indigo)}
+.vista.pie{align-items:flex-end}
+.vista.pie .cel{margin:0 0 40px}
+.datos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:64px}
+.datos div{border-top:1px solid var(--borde);padding:22px 0 26px}
+.datos dt{font-weight:600;font-size:18px}
+.datos dd{color:var(--gris);margin-top:4px}
+
+/* Negocios */
+.negocios{background:var(--lila)}
+.panel{background:#fff;border-radius:32px;overflow:hidden;display:flex;flex-direction:column}
+.panel>div:first-child{padding:36px 36px 0}
+.panel p{margin-top:10px;color:var(--gris);max-width:34em}
+.paneles{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;margin-top:52px}
+.p5{grid-column:span 5}.p7{grid-column:span 7}
+.recorte{height:400px;overflow:hidden;display:flex;justify-content:center;flex:none;margin-top:auto;padding-top:32px}
+.recorte .tablet img{width:100%;height:auto}
+.recorte .cel{width:min(290px,76%);height:max-content;box-shadow:none}
+.recorte .tablet{width:calc(100% - 36px);margin-left:36px;align-self:flex-start;height:max-content;border:10px solid var(--tinta);border-right:0;border-radius:28px 0 0 0;overflow:hidden}
+.panel.lleno{background:var(--indigo)}
+.panel.lleno h3,.panel.lleno p{color:#fff}
+.negocios .datos div{border-color:var(--borde)}
+
+/* Precio */
+.precio{background:var(--ambar);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px 72px;align-items:center}
+.precio h2{font-size:clamp(44px,7vw,84px);line-height:1}
+.precio p+p{margin-top:14px}
+.precio strong{font-weight:700}
+
+/* Preguntas y datos */
+.preguntas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:40px 72px;align-items:start}
+details{border-top:1px solid var(--borde)}
+details:last-child{border-bottom:1px solid var(--borde)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 0;font-weight:600;font-size:18px;line-height:1.35}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:11px;height:11px;border:solid var(--indigo);border-width:0 2px 2px 0;rotate:45deg;translate:-4px -3px}
+[open] summary::after{rotate:225deg;translate:-4px 3px}
+details p{color:var(--gris);padding:0 40px 24px 0}
+.cuenta{padding-top:0}
+.cuenta>div{background:var(--lila);border-radius:32px;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:20px 72px}
+.cuenta h2{font-size:clamp(28px,3.4vw,40px)}
+.cuenta p+p{margin-top:14px}
+
+/* Cierre y pie */
+.cierre{background:var(--indigo);color:#fff;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;align-items:center}
+.cierre .bajada{color:#fff}
+.reloj{width:min(100%,340px);justify-self:end}
+footer{padding-block:40px 48px;display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;font-size:15px}
+footer svg{height:30px;width:auto;color:var(--indigo)}
+footer a{padding:6px 0}
+footer .marca{margin-right:auto}
+footer p{flex-basis:100%;color:var(--gris);font-size:14px}
+
+@media(max-width:860px){
+  body{font-size:16px}
+  .portada-cuerpo,.precio,.preguntas,.cuenta>div,.cierre{grid-template-columns:minmax(0,1fr)}
+  .portada-cuerpo{gap:0}
+  .texto{padding:28px 0 44px}
+  nav{gap:4px 20px;padding:18px 0}nav svg{height:28px}nav a{font-size:15px}
+  .escena{height:440px;min-height:0;max-width:480px;width:100%;margin:0 auto}
+  .escena .cel{width:50%;border-width:6px;border-radius:30px}
+  .escena .cel:nth-of-type(1){left:0;top:84px}
+  .escena .cel:nth-of-type(2){right:0;top:16px}
+  .pasos{grid-template-columns:minmax(0,1fr);gap:48px}
+  .vista{height:400px}
+  .datos{grid-template-columns:minmax(0,1fr)}
+  .p5,.p7{grid-column:span 12}
+  .panel>div:first-child{padding:28px 24px 0}
+  .recorte{height:360px}
+  .recorte .tablet{width:calc(100% - 24px);margin-left:24px;border-width:7px 0 0 7px}
+  .recorte .tablet img{width:150%;max-width:none}
+  .reloj{justify-self:start;width:200px}
+  footer .marca{flex-basis:100%}
+}
+@media(max-width:430px){nav .opcional{display:none}.tiendas{gap:10px}.tienda{flex:1 1 150px;gap:9px;padding:10px 8px 10px 12px;border-radius:14px}.tienda svg{width:24px;height:24px}.tienda small{font-size:12px;white-space:nowrap}.tienda b{font-size:17px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
