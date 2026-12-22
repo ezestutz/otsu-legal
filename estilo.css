@@ -8,3 +8,6 @@ a{color:#4F46E5}
 li{margin:4px 0}
 .card{background:#fff;border:1px solid #E0E7FF;border-radius:16px;padding:16px 20px;margin:12px 0}
 footer{margin-top:40px;color:#6B6886;font-size:14px}
+.icono{border-radius:16px;border:1px solid #E0E7FF;display:block}
+.lema{color:#4F46E5;font-size:20px;margin:0 0 16px}
+.card h2{margin-top:4px}
