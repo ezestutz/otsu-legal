@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reservá con Otsu</title>
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Reservá tu turno con Otsu">
+<meta property="og:description" content="Pedí turno en este negocio desde la app Otsu.">
+<meta property="og:image" content="https://otsu-app.com/img/otsu-compartir.png">
+<meta name="theme-color" content="#4F46E5">
+<link rel="icon" type="image/png" href="/img/otsu-icono.png">
+<link rel="stylesheet" href="/inicio.css">
+<style>
+  body{background:var(--indigo);color:#fff;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+  main{flex:1;padding:0 var(--lado) 56px;max-width:720px}
+  .marca{display:inline-block;color:#fff;padding:26px 0}
+  .marca svg{height:34px;width:auto;display:block}
+  h1{font-size:clamp(38px,6vw,64px);line-height:1.05;margin-top:clamp(24px,6vh,72px)}
+  .bajada{color:#fff;max-width:28em}
+  .chico{margin-top:28px;font-size:15px;color:#E0E7FF}
+  .chico a{color:#fff}
+  [hidden]{display:none!important}
+</style>
+<script>
+  // Business links and QRs are https://otsu-app.com/b/<slug> (Otsu has no web: Eze, Dec 16 2026). GitHub Pages
+  // answers every address that doesn't exist with this page, so it serves /b/<slug> when the app is not installed.
+  // With the app installed the phone opens the app itself and this page never shows: Android through
+  // /.well-known/assetlinks.json, iPhone through apple-app-site-association (needs Apple's Team ID, see README).
+  var match = /^\/b\/([a-z0-9-]{1,80})\/?$/i.exec(location.pathname);
+  window.otsuSlug = match ? match[1].toLowerCase() : null;
+</script>
+</head>
+<body>
+<main>
+<a class="marca" href="/" aria-label="Otsu, inicio"><svg role="img" aria-label="Otsu" xmlns="http://www.w3.org/2000/svg" viewBox="180 100 860 240"><g transform="translate(164.75 332.06) scale(0.41791)"><circle cx="310.00" cy="-261.00" r="245.70" fill="none" stroke="currentColor" stroke-width="30.60"/><line x1="310.00" y1="-261.00" x2="310.00" y2="-390.52" stroke="currentColor" stroke-width="16.32" stroke-linecap="round"/><line x1="310.00" y1="-261.00" x2="399.49" y2="-261.00" stroke="currentColor" stroke-width="16.32" stroke-linecap="round"/><path d="M871.5 3.3Q807.8 3.3 774.2 -32.7Q740.6 -68.7 740.6 -129V-632.2H771V-133.7Q771 -80.5 797.2 -52.3Q823.5 -24.1 873.9 -24.1Q924.8 -24.1 958.2 -55L974.4 -33.5Q956 -14.7 928 -5.7Q900 3.3 871.5 3.3ZM641.8 -491.5V-518.7H942.9V-491.5Z" fill="currentColor"/><path d="M1247.3 3.3Q1183.8 3.3 1128.2 -16.4Q1072.5 -36.1 1042.8 -66.4L1058.8 -90.6Q1087.6 -64 1137.6 -44.2Q1187.6 -24.3 1248.2 -24.3Q1336.7 -24.3 1375.3 -54.6Q1414 -84.9 1414 -133.4Q1414 -168.8 1395.1 -189.3Q1376.2 -209.7 1344.9 -220.7Q1313.6 -231.6 1275.9 -238.3Q1238.2 -245.1 1200.5 -253.2Q1162.8 -261.2 1131.5 -275.9Q1100.3 -290.6 1081.4 -316.4Q1062.5 -342.2 1062.5 -385.5Q1062.5 -422.2 1082.6 -453Q1102.7 -483.8 1144.4 -503Q1186.1 -522.1 1250.7 -522.1Q1299.3 -522.1 1347.1 -507.8Q1395 -493.5 1424.7 -469.8L1408.8 -445.6Q1377.1 -470.3 1335.5 -482.4Q1293.9 -494.4 1250.6 -494.4Q1168.6 -494.4 1131.1 -463.1Q1093.7 -431.9 1093.7 -386.1Q1093.7 -349.6 1112.5 -328.2Q1131.4 -306.8 1162.7 -295.3Q1194 -283.8 1231.7 -277Q1269.4 -270.3 1306.7 -262.2Q1343.9 -254.2 1375.2 -240Q1406.5 -225.8 1425.4 -201Q1444.2 -176.1 1444.2 -133.8Q1444.2 -93.5 1422.3 -62.4Q1400.4 -31.2 1356.7 -13.9Q1313.1 3.3 1247.3 3.3Z" fill="currentColor"/><path d="M1800.1 3.3Q1733.7 3.3 1685.7 -21.2Q1637.7 -45.8 1611.8 -94.2Q1585.9 -142.7 1585.9 -213.7V-518.7H1616.3V-215.2Q1616.3 -121.8 1664.5 -73.3Q1712.8 -24.8 1800.7 -24.8Q1863.6 -24.8 1909.2 -51.3Q1954.8 -77.8 1979.2 -126.4Q2003.6 -174.9 2003.6 -238.8V-518.7H2034V0H2004.1V-145.5L2008 -137.8Q1985.4 -72.8 1931.7 -34.7Q1878 3.3 1800.1 3.3Z" fill="currentColor"/></g></svg></a>
+
+<div id="negocio">
+<h1><span data-antes>Este negocio toma turnos con Otsu</span><span data-despues hidden>Reservá con la app Otsu</span></h1>
+<p class="bajada" data-antes>La app sale muy pronto para Android y iPhone. Cuando esté, bajala y abrí este mismo link: vas directo a reservar en este negocio.</p>
+<p class="bajada" data-despues hidden>Los turnos de este negocio se piden desde la app Otsu. Bajala en tu teléfono y abrí este mismo link: vas directo a reservar.</p>
+<ul class="tiendas">
+<li class="tienda" data-tienda="android"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.6v16.8c0 .9 1 1.4 1.7.9l13-8.4a1.1 1.1 0 0 0 0-1.8l-13-8.4C6 2.200 5 2.700 5 3.600z"/></svg><span><small>Próximamente en</small> <b>Google Play</b></span></li>
+<li class="tienda" data-tienda="iphone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.500 18.500h3"/></svg><span><small>Próximamente en</small> <b>App Store</b></span></li>
+</ul>
+<p class="chico"><a href="/">Conocé Otsu</a></p>
+</div>
+
+<div id="otra" hidden>
+<h1>No encontramos esta página</h1>
+<p class="bajada"><a href="/" style="color:#fff">Ir al inicio de Otsu</a></p>
+</div>
+</main>
+<script src="/tiendas.js"></script>
+<script>
+  (function () {
+    if (!window.otsuSlug) {
+      document.getElementById("negocio").hidden = true;
+      document.getElementById("otra").hidden = false;
+      return;
+    }
+    // Google Play keeps the business in the install referrer: the app's first launch opens it in Reservar
+    // (otsu-mobile src/navigation/bookingLink.ts). The App Store has nothing like it; on iPhone the person opens
+    // the link again after installing, and Universal Links take them there.
+    var referrer = "otsu_slug=" + encodeURIComponent(window.otsuSlug) + "&utm_source=otsu_link";
+    var play = TIENDAS.android ? TIENDAS.android + (TIENDAS.android.indexOf("?") < 0 ? "?" : "&") + "referrer=" + encodeURIComponent(referrer) : "";
+    for (var a of document.querySelectorAll("a.tienda")) {
+      if (play && a.href.indexOf("play.google.com") >= 0) a.href = play;
+    }
+    // A phone goes straight to its store once the app is there. Until then (or on a computer) it stays here.
+    var ua = navigator.userAgent;
+    var iphone = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    if (/Android/i.test(ua) && play) location.replace(play);
+    else if (iphone && TIENDAS.iphone) location.replace(TIENDAS.iphone);
+  })();
+</script>
+</body>
+</html>
