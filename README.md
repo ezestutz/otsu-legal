@@ -4,9 +4,13 @@ Términos y condiciones y Política de privacidad de Otsu, publicados con GitHub
 
 - https://otsu-app.com/terminos
 - https://otsu-app.com/privacidad (este es el link para la ficha de Google Play)
+- https://otsu-app.com/soporte (ayuda y contacto; es el link de soporte para las tiendas)
 
 La app abre estas direcciones (otsu-mobile `src/legal.ts`). Si cambiás un texto de forma importante,
 subí `OTSU_LEGAL_VERSION` en el servidor para que la app pida aceptarlo de nuevo.
+
+El contacto público es soporte@otsu-app.com, que reenvía al Gmail de Eze (ImprovMX, plan gratis; registros MX y SPF
+en Route 53). Cambiar solo ese email no cambia la fecha de los textos ni `OTSU_LEGAL_VERSION`.
 
 ## Página de inicio
 
