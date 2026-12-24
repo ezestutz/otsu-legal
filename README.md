@@ -28,10 +28,10 @@ Cada negocio comparte `https://otsu-app.com/b/<negocio>` (link y QR desde la app
 
 - **Con la app instalada**, el teléfono abre la app directo en Reservar de ese negocio y esta web no aparece.
   - Android: lo autoriza `.well-known/assetlinks.json`, que tiene que listar cada app con la huella SHA-256 de
-    la clave que la firma. Hoy: `com.otsu.app` con la clave de subida, y `com.otsu.app.piloto` (APK de prueba)
-    con la clave de depuración pública de React Native. **Al salir a producción:** sumar a `com.otsu.app` la
-    huella de la **clave de firma de apps de Google Play** (Play Console > Otsu > Integridad de la app > Firma
-    de apps, después de subir la primera versión) y borrar el bloque de `com.otsu.app.piloto`.
+    la clave que la firma. Hoy: `com.otsu.app` con la clave de subida y la **clave de firma de apps de Google
+    Play** (Play Console > Otsu > Firma de apps; es la que llevan las apps instaladas desde Play), y
+    `com.otsu.app.piloto` (APK de prueba) con la clave de depuración pública de React Native.
+    **Al salir a producción:** borrar el bloque de `com.otsu.app.piloto`.
   - iPhone (Universal Links): falta `.well-known/apple-app-site-association`, que necesita el Team ID de la
     cuenta de Apple Developer. La app ya pide el dominio (otsu-mobile `app.config.ts`, `associatedDomains`).
     Cuando haya Team ID, crear el archivo (sin extensión) con:
